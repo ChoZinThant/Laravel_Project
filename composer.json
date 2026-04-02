@@ -1,0 +1,19 @@
+{
+    "name": "acer/application",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Libs\\": "_classes/Libs/",
+            "Helpers\\": "_classes/Helpers/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Cho Zin"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.11",
+        "fakerphp/faker": "^1.24"
+    }
+}

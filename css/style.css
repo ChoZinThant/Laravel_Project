@@ -1,0 +1,17 @@
+.wrap{
+    display: flex;
+}
+
+
+.wrap div{
+    flex-grow: 1;
+    background-color: aqua;
+    height: 200px;
+    text-align: center;
+    line-height: 200px;
+    margin: 20px;
+}
+
+.wrap div:first-child{
+    flex-grow: 2;
+}
